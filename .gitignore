@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Database dumps & local data
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+dump.rdb
+data/
+
+# Environment
+.env
+.env.local
+*.local
+
+# Node (for tooling / Mongoose examples)
+node_modules/
+package-lock.json
+
+# Temp
+tmp/
+temp/
+*.tmp
